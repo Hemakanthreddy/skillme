@@ -1,4 +1,4 @@
-# UptimeWatch: Website Uptime Monito
+# UptimeWatch: Website Uptime Monitor
 
 ![Test](https://github.com/Hemakanthreddy/YOUR-REPO/actions/workflows/test.yml/badge.svg)
 
