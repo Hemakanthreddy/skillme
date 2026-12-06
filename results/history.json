@@ -26,5 +26,19 @@
     "status": "UP",
     "code": 200,
     "response_ms": 63
+  },
+  {
+    "time": "2026-12-06T03:52:43+00:00",
+    "site": "https://www.google.com",
+    "status": "UP",
+    "code": 200,
+    "response_ms": 68
+  },
+  {
+    "time": "2026-12-06T03:52:44+00:00",
+    "site": "https://github.com",
+    "status": "UP",
+    "code": 200,
+    "response_ms": 65
   }
 ]
