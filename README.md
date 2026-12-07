@@ -14,4 +14,4 @@
 ## Automation
 - `test.yml` runs lint and tests on every push and pull request.
 - `monitor.yml` checks the sites every 30 minutes (or manually) and commits `results/history.json`.
-- Results are saved even when a site is down.
+- Results are saved even when a site is down
