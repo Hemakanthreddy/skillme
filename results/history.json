@@ -152,5 +152,19 @@
     "status": "UP",
     "code": 200,
     "response_ms": 90
+  },
+  {
+    "time": "2026-12-10T04:31:38+00:00",
+    "site": "https://www.google.com",
+    "status": "UP",
+    "code": 200,
+    "response_ms": 72
+  },
+  {
+    "time": "2026-12-10T04:31:39+00:00",
+    "site": "https://github.com",
+    "status": "UP",
+    "code": 200,
+    "response_ms": 166
   }
 ]
